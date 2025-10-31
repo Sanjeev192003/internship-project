@@ -1,0 +1,12 @@
+.mb-3{
+     text-align: center;
+}
+
+
+.navbar-expand .navbar-nav{
+
+   margin: 0px !important;
+   gap:20px;
+   
+}
+
