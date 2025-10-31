@@ -1,0 +1,355 @@
+.imges {
+  background-image: url('../images/doctor1.jpg'); /* better way if inside src */
+  width: 100%;
+  height: 100vh;         /* full screen height */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover; /* scale properly */
+}
+
+
+.hero-image img {
+  max-width: 100%;
+  height: auto;
+}
+
+.one{
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.two{
+    padding:0% 50% 0% 5%
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.btn-primary {
+  background-color: #007bff;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: #0056b3;
+}
+
+.btn-outline {
+  background: transparent;
+  color: #000;
+  padding: 12px 24px;
+  border: 2px solid #000;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+/* emergency contact */
+
+.cen{
+  padding-top: 5%;
+}
+.three{
+
+        background: lightskyblue;
+}
+.cart{
+      position: relative;
+       bottom: 320px;
+}
+.container1{
+       display: flex;
+       gap: 50px;
+       padding: 3% 4% 8px 14%
+}
+.cardbackground{
+      background-color: #007bff;
+      padding-bottom: 5%;
+}
+
+/* doctor appoinment css */
+
+    .container2{
+        display: flex;
+        /* margin-left: 10px; */
+        /* margin-bottom: 20px; */
+        box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+        column-gap: 20px;
+        /* width: 622px; */
+        /* padding-top: 2%; */
+
+    }
+    .appoint_card{
+       box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+       display: flex;
+       flex-direction: row;
+       padding: 2% 0% 2% 3%;
+       gap: 50px;
+       /* justify-content: space-evenly; */
+       margin-top: 5% !important;
+       width: 500px;
+       
+    }
+    .doc-details{
+       display: flex;
+       flex-direction: column;
+       justify-content: center;
+    }
+    h2{
+        margin: 0;
+    }
+    .cen1{
+       margin-top: 2%;
+    }
+  /* logo */
+  .owl-carousel {
+        display: flex;
+    gap: 10%;
+    padding: 7% 7% 8% 3%;
+    box-shadow: rgba(99, 98, 99, 0.2) 2px 17px 31px 6px;
+    margin-top: 61px;
+    margin-bottom: 42px;
+    
+  }
+
+  /* Section container */
+.doctors-section {
+  text-align: center;
+  padding: 60px 20px;
+  background: #fff;
+}
+
+.doctors-section h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.doctors-section p {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 40px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+}
+
+/* Cards grid */
+.doctor-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  justify-content: center;
+}
+
+/* Individual card */
+.doctor-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.doctor-card:hover {
+  transform: translateY(-8px);
+}
+
+.doctor-card img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Card content */
+.doctor-info {
+  padding: 20px;
+}
+
+.doctor-info h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 5px;
+}
+
+.doctor-info p {
+  font-size: 15px;
+  color: #777;
+  margin-bottom: 15px;
+}
+
+/* Contact + Social */
+.doctor-contact {
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 15px;
+  border-top: 1px solid #eee;
+  padding-top: 10px;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.social-links a {
+  font-size: 16px;
+  color: #444;
+  transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+  color: #007bff;
+}
+
+.Cards5 {
+      display: flex;
+    gap: 137px;
+    height: 315px;
+    /* width: 19px; */
+    margin-left: 20%;
+}
+
+
+  /* ===== Footer CSS ===== */
+.footer {
+  background: #fff;
+  color: #333;
+  padding: 50px 0 20px;
+  font-family: Arial, sans-serif;
+  border-top: 1px solid #eee;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+}
+
+.footer-column h4 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 10px;
+}
+
+.footer-column ul li a {
+  text-decoration: none;
+  color: #555;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.footer-column ul li a:hover {
+  color: #007bff;
+}
+
+/* Newsletter */
+.newsletter p {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.newsletter-form {
+  display: flex;
+  border: 1px solid #ddd;
+  overflow: hidden;
+  border-radius: 4px;
+}
+
+.newsletter-form input {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.newsletter-form button {
+  background: #0056ff;
+  color: #fff;
+  border: none;
+  padding: 0 20px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.newsletter-form button:hover {
+  background: #0040cc;
+}
+
+/* Footer bottom */
+.footer-bottom {
+  margin-top: 40px;
+  border-top: 1px solid #eee;
+  padding-top: 34px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  align-items: center;
+  font-size: 14px;
+  color: #666;
+  padding-left: 3%;
+  padding-right: 3%;
+}
+
+.footer-bottom a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.footer-bottom a:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom span {
+  color: red;
+}
+
+/* Social icons */
+.social-links a {
+  margin-left: 10px;
+  display: inline-block;
+  width: 32px;
+  height: 32px;
+  background: #333;
+  color: #fff;
+  text-align: center;
+  line-height: 32px;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+
+.social-links a:hover {
+  background: #007bff;
+}
+
+/* FontAwesome */
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css");

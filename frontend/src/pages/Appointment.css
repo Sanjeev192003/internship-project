@@ -1,0 +1,168 @@
+.about-area{
+    display: flex;
+    align-items: center;
+    gap: 122px;
+}
+.Appointment{
+       width: 54%;
+    padding: 7% 13% 9% 3%;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+
+}
+.box{
+    width: 50px;
+    height: 50px;
+    border-color: red;
+}
+
+    body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fff;
+    }
+
+    .containerone {
+      max-width: 1100px;
+      margin: 50px auto;
+      display: flex;
+      gap: 104px;
+    }
+
+    /* Left Section - FAQ */
+    .faq {
+      flex: 1;
+    }
+
+    .faq h2 {
+      font-size: 24px;
+      margin-bottom: 20px;
+    }
+
+    .accordion {
+      border-bottom: 1px solid #ddd;
+      margin-bottom: 10px;
+    }
+
+    .accordion-header {
+      font-size: 16px;
+      font-weight: 500;
+      padding: 15px 10px;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .accordion-content {
+      display: none;
+      padding: 15px;
+      background: #f7f7f7;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .accordion.active .accordion-content {
+      display: block;
+    }
+
+    .accordion-header span {
+      font-weight: bold;
+      font-size: 20px;
+    }
+
+    /* Right Section - Form */
+    .appointment {
+      flex: 1;
+    }
+
+    .appointment h2 {
+      font-size: 24px;
+      margin-bottom: 20px;
+    }
+
+    .appointment form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .appointment input,
+    .appointment textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+
+    .appointment textarea {
+      height: 120px;
+      resize: none;
+    }
+
+    .appointment button {
+      background: #0044cc;
+      color: #fff;
+      padding: 14px;
+      font-size: 16px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .appointment button:hover {
+      background: #0033aa;
+    }
+
+
+
+    /* Footer bottom */
+.footer-bottom {
+  margin-top: 40px;
+  border-top: 1px solid #eee;
+  padding-top: 34px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  align-items: center;
+  font-size: 14px;
+  color: #666;
+  padding-left: 3%;
+  padding-right: 3%;
+}
+
+.footer-bottom a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.footer-bottom a:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom span {
+  color: red;
+}
+
+/* Social icons */
+.social-links a {
+  margin-left: 10px;
+  display: inline-block;
+  width: 32px;
+  height: 32px;
+  background: #333;
+  color: #fff;
+  text-align: center;
+  line-height: 32px;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+
+.social-links a:hover {
+  background: #007bff;
+}
+
+/* FontAwesome */
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css");
